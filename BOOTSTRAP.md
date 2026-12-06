@@ -27,7 +27,7 @@ bash scripts/install.sh --fetch     # 全スキル＋外部の本体（ppt-maste
 
 聞き方の例：
 「スキルは全部入れました。外部サービスとつなぐと使えるものがあります。つなぎたいものを教えてください（後からでも大丈夫です）。
-① Cloudflare（サイト公開） ② GitHub ③ Google（ドライブ・スプレッドシート・Gmail・カレンダー） ④ X ⑤ Postiz（ショート動画の予約投稿） ⑥ Apify（リスト抽出の鍵マーク媒体） ⑦ Ryze AI（広告・SEO） ⑧ note ⑨ Indeed ⑩ 音声合成（Fish Audio など） ⑪ その他（表を見て）」
+① Cloudflare（サイト公開） ② GitHub ③ Google（ドライブ・スプレッドシート・Gmail・カレンダー） ④ X ⑤ Postiz（ショート動画の予約投稿） ⑥ Apify（リスト抽出の鍵マーク媒体） ⑦ Ryze AI（広告・SEO） ⑧ note ⑨ Indeed ⑩ 音声合成（Fish Audio など） ⑪ PR TIMES ⑫ Google Search Console ⑬ その他（表を見て）」
 
 - 選ばれたものだけ、接続の画面かシークレット入力カードを出す。キーやパスワードをチャットで受け取らない。
 - 選ばれなかったものは何もしない。そのスキルを使う場面が来たら、そのときに聞く。

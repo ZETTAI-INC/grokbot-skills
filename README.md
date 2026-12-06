@@ -2,7 +2,7 @@
 
 ## これは何？（はじめての方へ）
 
-Grok Bot（AIのアシスタント）に「仕事のやり方」を教えるための手順書（スキル）84個をまとめたものです。サイト・LPづくり、資料・スライド、紹介動画、日本語の文章、営業リスト、名刺や問い合わせの整理などに使えます。
+Grok Bot（AIのアシスタント）に「仕事のやり方」を教えるための手順書（スキル）102個をまとめたものです。サイト・LPづくり、AI検索対策、プレスリリース、資料・スライド、紹介動画、日本語の文章、営業リスト、名刺や問い合わせの整理などに使えます。
 
 使い方は、新しく作った Grok Bot のチャットに、下の文を**そのまま貼るだけ**です。ボットが自分でスキルを入れ、外部サービス（Googleドライブ、Cloudflare など）をつなぐかどうかだけ、まとめて聞いてきます。プログラミングの知識は要りません。
 
@@ -81,6 +81,12 @@ THIRD_PARTY_NOTICES.md       第三者の素材の出典・ライセンス
 | `web-quality-audit` | 速度・アクセシビリティ・SEOの監査 |
 | `vercel-web-guidelines` | UIコードの細かい規則で点検 |
 | `prototype` | UI部品の複数案を作って見比べる |
+
+### AI検索対策（AIO・GEO）
+`aio-geo-full-audit`（30項目の総合診断。入口）、`aio-geo-crawler-llms`（AIクローラー・robots.txt・llms.txt）、`aio-geo-schema-jsonld`（構造化データ）、`aio-geo-content-citation`（AIに引用されやすい本文）、`aio-geo-entity-authority`（社名・人物名の統一、外部の言及）、`aio-geo-gsc-analysis`（Search Console 分析）、`aio-geo-citation-monitor`（AIでの引用の計測）、`aio-geo-github-pr-ship`（改修をPRで出す）
+
+### プレスリリース（PR TIMES）
+`prtimes-news-angle`（ネタの価値と切り口。入口）、`prtimes-headline-lead`（タイトル・リード）、`prtimes-body-structure`（本文の構成）、`prtimes-ir-compliance`（配信前の法令・適時開示チェック）、`prtimes-survey-release`（調査リリース）、`prtimes-visual-typography`（画像・図）、`prtimes-seo-timing-media`（配信設定・時間）、`prtimes-media-pitch`（記者への個別連絡）、`prtimes-x-amplification`（Xで広げる）、`prtimes-editor-submission`（管理画面への入稿）
 
 ### 動き（アニメーション）
 `animate`（作る）、`review-animations`（レビュー）、`improve-animations`（改善プラン）、`find-animation-opportunities`（動かす場所探し）、`emil-design-eng`、`emil-ui-skills`（入口）、`gsap-motion`（GSAP）

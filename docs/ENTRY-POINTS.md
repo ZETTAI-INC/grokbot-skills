@@ -15,6 +15,19 @@
 bash scripts/install.sh --only site-builder-getting-started,site-ui-router,clone-website,website-downloader,nihongo,yomiyasu-rules,anti-ai-tone-ja,ai-ppoi-keshi,web-typography,impeccable,component-stack,leonardo-colors,design-md,animate,design-review-live,web-quality-audit
 ```
 
+## AI検索対策（AIO・GEO）
+- 入口：`aio-geo-full-audit`（現状を30項目で採点し、優先度つきの改善リストを出す）
+- 直す：`aio-geo-crawler-llms,aio-geo-schema-jsonld,aio-geo-content-citation,aio-geo-entity-authority`
+- 測る：`aio-geo-gsc-analysis,aio-geo-citation-monitor`（Search Console をつなぐと詳しくなる）
+- 本番に反映：`aio-geo-github-pr-ship`（GitHub のPRで出す。マージは承認後）
+
+## プレスリリース（PR TIMES）
+- 入口：`prtimes-news-angle`（出すか出さないか、切り口）
+- 書く：`prtimes-headline-lead,prtimes-body-structure,prtimes-survey-release,prtimes-visual-typography`
+- 配信前に必ず：`prtimes-ir-compliance`
+- 配信：`prtimes-seo-timing-media,prtimes-editor-submission`（入稿は本人ログイン、配信の確定は承認後）
+- 広げる：`prtimes-media-pitch,prtimes-x-amplification`
+
 ## 資料・スライド・図解
 - 入口：`deck-router`（資料の作り方は `shiryo-tsukurikata`）
 - 構成：`storybrand-copy,made-to-stick`

@@ -25,7 +25,15 @@
 | 手元のMac（Grok Bot にマシン登録） | Macのセキュリティ点検 | mac-security-getting-started | 使えない |
 | Jev（APIキー） | 重い作業の前の判定 | jev-usage-router | 判定なしで進む |
 | 画像生成API（Together など、任意） | hallmark の画像生成スクリプト | hallmark | Grok Bot の画像生成を使う |
+| PR TIMES（企業管理画面、本人がログイン） | プレスリリースの入稿・予約（配信の確定は承認後） | prtimes-editor-submission（企画・原稿は prtimes-news-angle、prtimes-headline-lead、prtimes-body-structure、prtimes-ir-compliance、prtimes-survey-release、prtimes-visual-typography、prtimes-seo-timing-media、prtimes-media-pitch） | 原稿と画像を作って渡すだけ |
+| X（PR 用） | 配信したリリースを X で広げる | prtimes-x-amplification | 投稿文だけ作る |
+| Google Search Console（Bing Webmaster Tools も任意） | 検索の表示・クリック、インデックス、AI 検索の影響の分析 | aio-geo-gsc-analysis、aio-geo-full-audit、aio-geo-citation-monitor ほか aio-geo-* | 公開ページだけで診断 |
+| GA4（任意） | AI 検索からの流入の計測 | aio-geo-citation-monitor | 計測なしで引用の有無だけ見る |
+| GitHub（サイトのリポジトリ） | AIO・GEO の改修を PR で出す | aio-geo-github-pr-ship | 改修案を文書で渡す |
+| Cloudflare（サイトの設定） | AI クローラーの許可・拒否、robots.txt、WAF の確認 | aio-geo-crawler-llms、aio-geo-github-pr-ship | 設定案を文書で渡す |
+| ChatGPT・Perplexity などの AI 検索（公式 UI か公式 API） | AI に引用されているかの計測 | aio-geo-citation-monitor | 手で検索して記録 |
+| Juice（MagicPath のデザインモデル Juice-1） | サイトの見た目づくり | （juice-design は今の版に未収録） | 他のデザイン系スキルで作る |
+| 送る君（OKURUKUN） | 問い合わせフォームへの送信準備 | （okurukun-unyou は今の版に未収録） | 使えない |
 
-## このリポジトリにまだ入っていないもの
-
-次の外部サービスを使うスキル（PR TIMES の入稿、Juice-1 のデザイン、送る君のフォーム送信、AI検索対策の Search Console / GitHub 連携など）は、今の版には入っていません。追加したらこの表に足します。
+## 補足
+- Juice と送る君は、使うスキル（juice-design、okurukun-unyou）の本文をこのリポジトリにまだ収録できていません。収録したら表の「使うスキル」を更新します。
