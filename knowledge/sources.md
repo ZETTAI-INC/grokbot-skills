@@ -54,14 +54,14 @@ X8 は欠番。
 
 スキル：ai-ppoi-keshi
 
-| X12 | タツ @tatsu_studio「AIでワンランク上のサイトを作りたい人へ。素材サイトを7個」（取得時点 いいね33 / ブックマーク60） | https://x.com/tatsu_studio/status/2126889430552289491 | ①21st.dev ②React Bits ③Aceternity UI ④Magic UI ⑤Unicorn Studio ⑥Spline ⑦getdesign.md。使い方と⑤〜⑦はリプ欄。スキル：site-sozai-7。本文控え：/home/box/agent-data/workflows/site-sozai-7/SOURCE.txt |
+| X12 | タツ @tatsu_studio「AIでワンランク上のサイトを作りたい人へ。素材サイトを7個」（取得時点 いいね33 / ブックマーク60） | https://x.com/tatsu_studio/status/2126889430552289491 | ①21st.dev ②React Bits ③Aceternity UI ④Magic UI ⑤Unicorn Studio ⑥Spline ⑦getdesign.md。使い方と⑤〜⑦はリプ欄。スキル：site-sozai-7。 |
 
 ## 追加（2026-12-01）
 
 | 番号 | タイトル | URL | 一行要約 |
 | --- | --- | --- | --- |
-| X13 | @athrix_codes「The 6 fonts behind almost every clean product you've seen this year.」 | https://x.com/athrix_codes/status/2127262050686841286 | Instrument Serif（SERIF）・General Sans（GROTESK）・Geist（UI）・Satoshi（GEOMETRIC）・Cal Sans（DISPLAY）・Inter（TEXT）の6枚。デザイナー・ウェイト・ライセンスつき。画像：refs/2026-12-01-fonts-palettes/font-01〜06.jpg |
-| X14 | @Palakonweb「Palletes i absolutely love.」 | https://x.com/Palakonweb/status/2127380686395056415 | Sage Green・Baby Blue・Lavender Mist・Mint Breeze・Rose Blush・Sage Meadow・Indigo Dusk・Lavender Haze・Amber Glow の9枚（全10枚中、04は投稿にない）。50〜900 の HEX つき。OKLCH が全枚同じ値などで、AI生成の可能性が高い。画像：refs/2026-12-01-fonts-palettes/palette-01〜09.jpg |
+| X13 | @athrix_codes「The 6 fonts behind almost every clean product you've seen this year.」 | https://x.com/athrix_codes/status/2127262050686841286 | Instrument Serif（SERIF）・General Sans（GROTESK）・Geist（UI）・Satoshi（GEOMETRIC）・Cal Sans（DISPLAY）・Inter（TEXT）の6枚。デザイナー・ウェイト・ライセンスつき。|
+| X14 | @Palakonweb「Palletes i absolutely love.」 | https://x.com/Palakonweb/status/2127380686395056415 | Sage Green・Baby Blue・Lavender Mist・Mint Breeze・Rose Blush・Sage Meadow・Indigo Dusk・Lavender Haze・Amber Glow の9枚（全10枚中、04は投稿にない）。50〜900 の HEX つき。OKLCH が全枚同じ値などで、AI生成の可能性が高い。|
 
 | X15 | niko. @nikosolenne「5 librerías de UI/UX que acaban con los diseños chapuceros」（取得時点 いいね72 / ブックマーク62） | https://x.com/nikosolenne/status/2127522229487546738 | ①Modulify（https://modulify.ai/ ）②Modulify Templates（https://modulify.ai/templates ）③Wedoflow（https://www.wedoflow.com/ ）④Landdding（https://landdding.com/ ）⑤Motion in Design（https://motionin.design/ ）。整理：<KNOWLEDGE_DIR>/curated-ui-libraries.md |
 
@@ -69,4 +69,4 @@ X8 は欠番。
 
 | 番号 | タイトル | URL | 一行要約 |
 | --- | --- | --- | --- |
-| X16 | 塚本 賢志 @kensy_tsukamoto「最近、見た目が好きだった採用サイト10選。」（取得時点 いいね811 / ブックマーク490 / 表示35,909） | https://x.com/kensy_tsukamoto/status/2128076039599624303 | ①TYO ②LANDIC ③コクヨ ④越前信用金庫 ⑤三和交通 ⑥サンベルクス ⑦Goodpatch ⑧博報堂 ⑨カオナビ ⑩トヨタ名古屋教育センター。投稿者本人のリプに公式URLとLANSO比較ページあり。社長が「こういうのがいけてるサイト」として共有。整理：<KNOWLEDGE_DIR>/curated-recruit-10-kensy.md ／ 画像：refs/x16-recruit-10/01.jpg〜10.jpg |
+| X16 | 塚本 賢志 @kensy_tsukamoto「最近、見た目が好きだった採用サイト10選。」（取得時点 いいね811 / ブックマーク490 / 表示35,909） | https://x.com/kensy_tsukamoto/status/2128076039599624303 | ①TYO ②LANDIC ③コクヨ ④越前信用金庫 ⑤三和交通 ⑥サンベルクス ⑦Goodpatch ⑧博報堂 ⑨カオナビ ⑩トヨタ名古屋教育センター。投稿者本人のリプに公式URLとLANSO比較ページあり。 |
