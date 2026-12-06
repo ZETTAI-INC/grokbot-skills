@@ -4,12 +4,10 @@
 
 | スキル | 出典 | ライセンス | 著作権者 | 備考 |
 |---|---|---|---|---|
-| ppt-master | hugohe3/ppt-master | MIT | Hugo He | 本体は fetch-upstream.sh で取得（SKILL.md・LICENSE・README-ja.md のみ同梱） |
 | taste-frontend | Leonxlnx/taste-skill | MIT | Leonxlnx | assets は fetch-upstream.sh で取得 |
 | hallmark | Nutlope/hallmark | MIT | Hallmark contributors |  |
 | impeccable | pbakaus/impeccable | Apache-2.0 | pbakaus |  |
 | frontend-design-ant | anthropics/skills (frontend-design) | Apache-2.0 | Anthropic |  |
-| theme-factory | anthropics/skills (theme-factory) | Apache-2.0 | Anthropic |  |
 | clone-website | TerminalSkills/skills (clone-website) | Apache-2.0 | TerminalSkills | kit/ は自作の道具（node_modules は同梱しない） |
 | design-md | google-labs-code/design.md | Apache-2.0 | Google LLC |  |
 | leonardo-colors | adobe/leonardo | Apache-2.0 | Adobe |  |
@@ -19,14 +17,11 @@
 | animate / emil-design-eng / emil-ui-skills / find-animation-opportunities / improve-animations / review-animations / prototype / pick-ui-library | emilkowalski/skills | MIT | Emil Kowalski |  |
 | cro-landing / made-to-stick / refactoring-ui / storybrand-copy / web-typography | wondelai/skills | MIT | Wondel.ai sp. z o.o. |  |
 | design-review-live | OneRedOak/claude-code-workflows | MIT | Patrick Ellis |  |
-| diagram-design | cathrynlavery/diagram-design | MIT | Cathryn Lavery |  |
-| frontend-slides | zarazhangrui/frontend-slides | MIT | Zara Zhang |  |
 | gsap-motion | greensock/gsap-skills | MIT | GreenSock |  |
 | interface-design | Dammyjay93/interface-design | MIT | Damola Akinleye |  |
 | interfaces-feel-better | jakubkrehel/make-interfaces-feel-better | MIT | Jakub Krehel |  |
 | rembg-cutout | danielgatis/rembg | MIT | Daniel Gatis | 使い方の手順書のみ。rembg 本体は pip で入れる |
 | vercel-web-guidelines | vercel-labs/agent-skills | MIT | Vercel Labs |  |
-| visual-explainer | nicobailon/visual-explainer | MIT | Nico Bailon | kit/vendor 内に別ライセンス（PELE-LICENSE）あり |
 | web-quality-audit | addyosmani/web-quality-skills | MIT | Addy Osmani |  |
 
 ## 参考にしたが、本文を入れていないもの
@@ -41,4 +36,3 @@ X やブログの記事を参考にしたスキルは、**本文の写しを入�
 ## ライセンスが明記されていないもの
 
 - website-downloader：AhmadIbrahiim/Website-downloader の取得手順だけを書いています。本体は入っていません。
-- design-rules-docs（hitomimorita-commits/design-rules-docs）：作者がライセンスを明記していないため同梱していません。`scripts/fetch-upstream.sh <置き場> --with-design-rules-docs` で自分の環境に取得できます（使うかどうかは各自の判断）。

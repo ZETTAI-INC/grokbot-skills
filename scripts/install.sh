@@ -5,7 +5,7 @@
 #   bash scripts/install.sh --dest <フォルダ>     # 入れる先を指定
 #   bash scripts/install.sh --only site-ui-router,nihongo   # 一部だけ
 #   bash scripts/install.sh --force               # 同名のスキルを上書き（元は .bak-日時 に退避）
-#   bash scripts/install.sh --fetch               # 大きな外部スキル（ppt-master / taste-frontend の素材）も取得
+#   bash scripts/install.sh --fetch               # 大きな外部素材（taste-frontend の assets）も取得
 set -euo pipefail
 
 REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"

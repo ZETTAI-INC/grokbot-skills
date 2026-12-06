@@ -45,7 +45,7 @@ description: >-
 | 作り直し（リデザイン） | 土台1つ（hallmark redesign か impeccable）＋ website-downloader（参考の中身を読む）＋ clone-website（崩さずに組み直す）＋ storybrand-copy。道具：design-md で新しい見た目を固定 | 土台 ＋ web-typography。道具：component-stack、leonardo-colors | design-review-live ＋ web-quality-audit |
 | アニメ追加 | find-animation-opportunities ＋ animate | animate ＋ gsap-motion（スクロール連動のとき）か emil-design-eng | review-animations ＋ vercel-web-guidelines |
 | UI案を複数比べたい | prototype ＋ 土台1つ | prototype ＋ refactoring-ui。道具：案ごとに design-md を1つずつ作ると比べやすい | design-review-live |
-| 表示速度・品質だけ | web-quality-audit ＋ web-perf | web-quality-audit | web-quality-audit ＋ design-review-live |
+| 表示速度・品質だけ | web-quality-audit ＋ web-perf（任意。このリポには無い。Cloudflare のプラグイン） | web-quality-audit | web-quality-audit ＋ design-review-live |
 
 ## 選ぶときの判断基準
 1. 何のページか：買う・申し込む（LP）、知る（会社・記事）、操作する（管理画面）。迷ったら impeccable の4モード（Persuade / Operate / Read / Experience）で決める。

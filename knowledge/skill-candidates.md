@@ -28,6 +28,6 @@
 
 ## 次点
 
-- taste-skill（Leonxlnx/taste-skill、MIT）：`npx skills add https://github.com/Leonxlnx/taste-skill --skill "design-taste-frontend"`。Node 22 以上と Chrome が要る。文章の型の一覧（copy-tells.md）が詳しい。画像に説明文を付けないなど独自の決まりが強く、ラスワン案件にそのまま合わない部分がある。
+- taste-skill（Leonxlnx/taste-skill、MIT）：`npx skills add https://github.com/Leonxlnx/taste-skill --skill "design-taste-frontend"`。Node 22 以上と Chrome が要る。文章の型の一覧（copy-tells.md）が詳しい。画像に説明文を付けないなど独自の決まりが強く、案件によってはそのまま合わない部分がある。
 - unslop（heydamir/unslop、CC-BY-4.0）：`git clone https://github.com/heydamir/unslop` のあと skills フォルダへコピー。商用利用は作者表記とリンクが条件。画像生成サービスは有料になるので使わない。
 - web-design-guidelines（vercel-labs/agent-skills、MIT）：`npx skills add vercel-labs/agent-skills`。a11y と操作の細かい点の確認に使える。

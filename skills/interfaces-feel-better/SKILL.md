@@ -36,4 +36,4 @@ description: >-
 - 原文：<SKILLS_DIR>/interfaces-feel-better/FULL.md（英語）
 - 付属：<SKILLS_DIR>/interfaces-feel-better/ の references/ scripts/ など
 - 原文の中の `<skill-dir>` や `.agents/skills/...` などのパスは、<SKILLS_DIR>/interfaces-feel-better/ に読み替える。
-- 振り分けは site-ui-router / deck-router に従う。単独で全部を当てない。
+- 振り分けは site-ui-router（deck-router は任意。このリポには無い） に従う。単独で全部を当てない。

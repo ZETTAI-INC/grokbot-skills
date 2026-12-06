@@ -33,4 +33,4 @@ taste-frontend・hallmark と同時に「方向決め」に使わない。どれ
 - 原文：<SKILLS_DIR>/impeccable/FULL.md（英語）
 - 付属：<SKILLS_DIR>/impeccable/ の references/ scripts/ など
 - 原文の中の `<skill-dir>` や `.agents/skills/...` などのパスは、<SKILLS_DIR>/impeccable/ に読み替える。
-- 振り分けは site-ui-router / deck-router に従う。単独で全部を当てない。
+- 振り分けは site-ui-router（deck-router は任意。このリポには無い） に従う。単独で全部を当てない。

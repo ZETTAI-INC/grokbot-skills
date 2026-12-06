@@ -1,4 +1,4 @@
-# BOOTSTRAP（Grok Bot がこのリポジトリを読んでスキルを入れる手順）
+# BOOTSTRAP（Grok Bot がこのリポジトリを読んでサイト構築用のスキルを入れる手順）
 
 あなたは Grok Bot です。利用者から「このGitを読んでスキルを入れて」と言われたら、次の順に進めてください。
 
@@ -15,7 +15,7 @@ cd grokbot-skills
 
 ## 2. 全部入れる
 ```bash
-bash scripts/install.sh --fetch     # 全スキル＋外部の本体（ppt-master / taste-frontend の素材）
+bash scripts/install.sh --fetch     # 全スキル＋外部の素材（taste-frontend の assets）
 ```
 - 置き場の既定は `~/agent-data/workflows`（Grok Bot のスキル置き場）。無ければ `~/grokbot-skills-installed`。`--dest <フォルダ>` で変えられる。
 - 同じ名前のスキルがあれば飛ばす（上書きしない）。
@@ -26,8 +26,8 @@ bash scripts/install.sh --fetch     # 全スキル＋外部の本体（ppt-maste
 `docs/EXTERNAL-SERVICES.md` の表を見て、利用者に**1通で**聞く。1つずつ聞かない。
 
 聞き方の例：
-「スキルは全部入れました。外部サービスとつなぐと使えるものがあります。つなぎたいものを教えてください（後からでも大丈夫です）。
-① Cloudflare（サイト公開） ② GitHub ③ Google（ドライブ・スプレッドシート・Gmail・カレンダー） ④ X ⑤ Postiz（ショート動画の予約投稿） ⑥ Apify（リスト抽出の鍵マーク媒体） ⑦ Ryze AI（広告・SEO） ⑧ note ⑨ Indeed ⑩ 音声合成（Fish Audio など） ⑪ PR TIMES ⑫ Google Search Console ⑬ その他（表を見て）」
+「スキルは全部入れました。サイトづくりで外部サービスとつなぐと使えるものがあります。つなぎたいものを教えてください（後からでも大丈夫です）。
+① Cloudflare（サイトの公開） ② GitHub（ソース管理） ③ Juice（見た目を3案作る。前払いクレジット） ④ Ryze AI（SEO の点検） ⑤ その他（表を見て）」
 
 - 選ばれたものだけ、接続の画面かシークレット入力カードを出す。キーやパスワードをチャットで受け取らない。
 - 選ばれなかったものは何もしない。そのスキルを使う場面が来たら、そのときに聞く。
@@ -54,7 +54,5 @@ bash scripts/install.sh --fetch     # 全スキル＋外部の本体（ppt-maste
 サイト・LPを作る依頼が来たら、site-ui-router の「最初に必ず聞く2つ」（今の自社サイトURL、真似したい参考サイトURL）を先に聞く。初回の会話は site-builder-getting-started。
 
 ## 外部の取得が要るもの
-- `ppt-master`：本体（scripts/templates）は `--fetch` で公式リポジトリから取得。
 - `taste-frontend`：素材（assets）は `--fetch` で取得。
 - `clone-website`：`kit/` で `npm install`。
-- `design-rules-docs`：`bash scripts/fetch-upstream.sh <置き場> --with-design-rules-docs`（作者がライセンスを明記していないため、同梱していない）。

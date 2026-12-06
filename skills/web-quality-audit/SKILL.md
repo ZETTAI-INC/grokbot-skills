@@ -29,4 +29,4 @@ SEOの深掘りは既存の seo-audit を優先。数字は実測したものだ
 - 原文：<SKILLS_DIR>/web-quality-audit/FULL.md（英語）
 - 付属：<SKILLS_DIR>/web-quality-audit/ の references/ scripts/ など
 - 原文の中の `<skill-dir>` や `.agents/skills/...` などのパスは、<SKILLS_DIR>/web-quality-audit/ に読み替える。
-- 振り分けは site-ui-router / deck-router に従う。単独で全部を当てない。
+- 振り分けは site-ui-router（deck-router は任意。このリポには無い） に従う。単独で全部を当てない。

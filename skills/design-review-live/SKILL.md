@@ -31,4 +31,4 @@ Playwright MCP の代わりに、箱の Chrome（/usr/bin/google-chrome）でス
 - 原文：<SKILLS_DIR>/design-review-live/FULL.md（英語）
 - 付属：<SKILLS_DIR>/design-review-live/ の references/ scripts/ など
 - 原文の中の `<skill-dir>` や `.agents/skills/...` などのパスは、<SKILLS_DIR>/design-review-live/ に読み替える。
-- 振り分けは site-ui-router / deck-router に従う。単独で全部を当てない。
+- 振り分けは site-ui-router（deck-router は任意。このリポには無い） に従う。単独で全部を当てない。
