@@ -1,0 +1,22 @@
+# シリーズの見出し画像をまとめて作る設定の例。
+# パス・文言・色は、本人の設定に置き換えて使う。
+photo: /path/to/author.jpg
+crop: [160, 40, 1108, 1360]
+theme: cream
+accent: "#D93025"
+badge_prefix: "実践マニュアル その"
+lines:
+  - 現場で使う人が
+  - 本気で残す
+  - 業務の自動化
+highlight: 3
+out_dir: ./thumbs
+parts:
+  - n: 1
+    sub: なぜこの道具を選んだか
+    slides: [/path/to/slide-a.png, /path/to/slide-b.png, /path/to/slide-c.png]
+    out: ./thumbs/thumb-01.png
+  - n: 2
+    sub: 申し込みと最初の準備
+    slides: [/path/to/slide-d.png, /path/to/slide-e.png, /path/to/slide-f.png]
+    out: ./thumbs/thumb-02.png
